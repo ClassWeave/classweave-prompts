@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# 编辑器 / IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 临时草稿（请放在 drafts/ 而不是直接污染各 scope）
+drafts/
+
+# AI 工具本地缓存与会话
+.cursor/
+.specstory/
+.claude/
+.codex/
+*.local.md
+
+# 不希望泄漏的素材（建议在脱敏后再移出）
+private/
+secrets/
+
+# 抽取脚本的临时输入（原始日志含敏感信息，请勿提交）
+temp/
+raw/
+
+# 抽取脚本的本地脱敏配置（含项目特有的字面量密钥，绝不能提交）
+tools/secrets.local.json
